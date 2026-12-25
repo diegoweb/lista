@@ -1,0 +1,255 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="tnt" tvg-name="TNT" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tnt-150x150.png" group-title="Canais de TV",TNT
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/tnt.m3u8
+#EXTINF:-1 tvg-id="sportv5" tvg-name="Sportv 5" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv5-150x150.jpg" group-title="Canais de TV",Sportv 5
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_sportv5.m3u8
+#EXTINF:-1 tvg-id="pt-sporttv-4" tvg-name="PT – Sporttv 4" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv-4-150x150.png" group-title="Canais de TV",PT – Sporttv 4
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_sportv4.m3u8
+#EXTINF:-1 tvg-id="pt-sporttv-3" tvg-name="PT – Sporttv 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv-3-150x150.png" group-title="Canais de TV",PT – Sporttv 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_sportv3.m3u8
+#EXTINF:-1 tvg-id="pt-sporttv-2" tvg-name="PT – Sporttv 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv-2-150x150.png" group-title="Canais de TV",PT – Sporttv 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_sportv2.m3u8
+#EXTINF:-1 tvg-id="pt-sporttv-1" tvg-name="PT – Sporttv 1" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv-1-150x150.png" group-title="Canais de TV",PT – Sporttv 1
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_sportv1.m3u8
+#EXTINF:-1 tvg-id="pt-eleven-3" tvg-name="PT – Eleven 3" tvg-logo="" group-title="Canais de TV",PT – Eleven 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_eleven3.m3u8
+#EXTINF:-1 tvg-id="pt-eleven-2" tvg-name="PT – Eleven 2" tvg-logo="" group-title="Canais de TV",PT – Eleven 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_eleven2.m3u8
+#EXTINF:-1 tvg-id="pt-eleven-1" tvg-name="PT – Eleven 1" tvg-logo="" group-title="Canais de TV",PT – Eleven 1
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/pt_eleven1.m3u8
+#EXTINF:-1 tvg-id="warnerchannel" tvg-name="Warnerchannel" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/warnerchannel-150x150.png" group-title="Canais de TV",Warnerchannel
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/warnerchannel.m3u8
+#EXTINF:-1 tvg-id="universal" tvg-name="Universal" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/universaltv-150x150.png" group-title="Canais de TV",Universal
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/universaltv.m3u8
+#EXTINF:-1 tvg-id="ufc-fight-pass" tvg-name="UFC Fight Pass" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/ufcfightpass-150x150.png" group-title="Canais de TV",UFC Fight Pass
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/ufcfightpass.m3u8
+#EXTINF:-1 tvg-id="tnt-series" tvg-name="TNT Series" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tntseries-150x150.png" group-title="Canais de TV",TNT Series
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/tntseries.m3u8
+#EXTINF:-1 tvg-id="tnt-novelas" tvg-name="TNT Novelas" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tntnovelas-150x150.png" group-title="Canais de TV",TNT Novelas
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/tntnovelas.m3u8
+#EXTINF:-1 tvg-id="tlc" tvg-name="TLC" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tlc-150x150.png" group-title="Canais de TV",TLC
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/tlc.m3u8
+#EXTINF:-1 tvg-id="telecine-touch" tvg-name="Telecine Touch" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tctouch-1-150x150.jpg" group-title="Canais de TV",Telecine Touch
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/telecinetouch.m3u8
+#EXTINF:-1 tvg-id="telecine-premium" tvg-name="Telecine Premium" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tcpremium-1-150x150.jpg" group-title="Canais de TV",Telecine Premium
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/telecinepremium.m3u8
+#EXTINF:-1 tvg-id="telecine-pipoca" tvg-name="Telecine Pipoca" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tcpipoca-150x150.jpg" group-title="Canais de TV",Telecine Pipoca
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/telecinepipoca.m3u8
+#EXTINF:-1 tvg-id="telecine-fun" tvg-name="Telecine Fun" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tcfun-150x150.jpg" group-title="Canais de TV",Telecine Fun
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/telecinefun.m3u8
+#EXTINF:-1 tvg-id="telecine-cult" tvg-name="Telecine Cult" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tccult-150x150.jpg" group-title="Canais de TV",Telecine Cult
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/telecinecult.m3u8
+#EXTINF:-1 tvg-id="telecine-action" tvg-name="Telecine Action" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tcaction-150x150.jpg" group-title="Canais de TV",Telecine Action
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/telecineaction.m3u8
+#EXTINF:-1 tvg-id="tcm" tvg-name="TCM" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tcm-150x150.png" group-title="Canais de TV",TCM
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/tcm.m3u8
+#EXTINF:-1 tvg-id="studio-universal" tvg-name="Studio Universal" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/studiouniversal-150x150.png" group-title="Canais de TV",Studio Universal
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/studiouniversal.m3u8
+#EXTINF:-1 tvg-id="star-channel" tvg-name="Star Channel" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/starchannel-150x150.png" group-title="Canais de TV",Star Channel
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/starchannel.m3u8
+#EXTINF:-1 tvg-id="sportv-4" tvg-name="Sportv 4" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv4-150x150.jpg" group-title="Canais de TV",Sportv 4
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/sportv4.m3u8
+#EXTINF:-1 tvg-id="sportv-3" tvg-name="Sportv 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv3-150x150.png" group-title="Canais de TV",Sportv 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/sportv3.m3u8
+#EXTINF:-1 tvg-id="sportv-2" tvg-name="Sportv 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv2-150x150.png" group-title="Canais de TV",Sportv 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/sportv2.m3u8
+#EXTINF:-1 tvg-id="sportv" tvg-name="Sportv" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sportv-150x150.png" group-title="Canais de TV",Sportv
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/sportv.m3u8
+#EXTINF:-1 tvg-id="space" tvg-name="Space" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/space-150x150.png" group-title="Canais de TV",Space
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/space.m3u8
+#EXTINF:-1 tvg-id="sexy-hot" tvg-name="Sexy Hot" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/20/sxhot-150x150.jpg" group-title="Canais de TV",Sexy Hot
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/sexyhot.m3u8
+#EXTINF:-1 tvg-id="sony-channel" tvg-name="Sony Channel" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sonychannel-150x150.png" group-title="Canais de TV",Sony Channel
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/sonychannel.m3u8
+#EXTINF:-1 tvg-id="sbt-central" tvg-name="SBT Central" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/sbt-150x150.png" group-title="Canais de TV",SBT Central
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/sbt.m3u8
+#EXTINF:-1 tvg-id="record" tvg-name="Record" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/record-150x150.png" group-title="Canais de TV",Record
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/record.m3u8
+#EXTINF:-1 tvg-id="prime-video-2" tvg-name="Prime Video 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/primevideo-1-150x150.png" group-title="Canais de TV",Prime Video 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/primevideo2.m3u8
+#EXTINF:-1 tvg-id="prime-video" tvg-name="Prime Video" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/primevideo-150x150.png" group-title="Canais de TV",Prime Video
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/primevideo.m3u8
+#EXTINF:-1 tvg-id="premiere-8" tvg-name="Premiere 8" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-7-150x150.png" group-title="Canais de TV",Premiere 8
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere8.m3u8
+#EXTINF:-1 tvg-id="premiere-7" tvg-name="Premiere 7" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-6-150x150.png" group-title="Canais de TV",Premiere 7
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere7.m3u8
+#EXTINF:-1 tvg-id="premiere-6" tvg-name="Premiere 6" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-5-150x150.png" group-title="Canais de TV",Premiere 6
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere6.m3u8
+#EXTINF:-1 tvg-id="premiere-5" tvg-name="Premiere 5" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-4-150x150.png" group-title="Canais de TV",Premiere 5
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere5.m3u8
+#EXTINF:-1 tvg-id="premiere-4" tvg-name="Premiere 4" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-3-150x150.png" group-title="Canais de TV",Premiere 4
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere4.m3u8
+#EXTINF:-1 tvg-id="premiere-3" tvg-name="Premiere 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-2-150x150.png" group-title="Canais de TV",Premiere 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere3.m3u8
+#EXTINF:-1 tvg-id="premiere-2" tvg-name="Premiere 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-1-150x150.png" group-title="Canais de TV",Premiere 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere2.m3u8
+#EXTINF:-1 tvg-id="premiere-1" tvg-name="Premiere 1" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/premiere-150x150.png" group-title="Canais de TV",Premiere 1
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/premiere.m3u8
+#EXTINF:-1 tvg-id="play-boy" tvg-name="Play Boy" tvg-logo="" group-title="Canais de TV",Play Boy
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/playboy.m3u8
+#EXTINF:-1 tvg-id="paramount-plus-2" tvg-name="Paramount Plus 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/paramountplus-1-150x150.png" group-title="Canais de TV",Paramount Plus 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/paramountplus2.m3u8
+#EXTINF:-1 tvg-id="paramount-plus" tvg-name="Paramount Plus" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/paramountplus-150x150.png" group-title="Canais de TV",Paramount Plus
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/paramountplus.m3u8
+#EXTINF:-1 tvg-id="paramount" tvg-name="Paramount" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/paramountchannel-150x150.png" group-title="Canais de TV",Paramount
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/paramountchannel.m3u8
+#EXTINF:-1 tvg-id="off" tvg-name="OFF" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/off-150x150.png" group-title="Canais de TV",OFF
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/off.m3u8
+#EXTINF:-1 tvg-id="nick-junior" tvg-name="Nick Junior" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/nickjr-150x150.png" group-title="Canais de TV",Nick Junior
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/nickjunior.m3u8
+#EXTINF:-1 tvg-id="nickelodeon" tvg-name="Nickelodeon" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/nickelodeon-150x150.png" group-title="Canais de TV",Nickelodeon
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/nickelodeon.m3u8
+#EXTINF:-1 tvg-id="multishow" tvg-name="Multishow" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/multishow-150x150.png" group-title="Canais de TV",Multishow
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/multishow.m3u8
+#EXTINF:-1 tvg-id="mtv" tvg-name="MTV" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/mtv-150x150.png" group-title="Canais de TV",MTV
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/mtv.m3u8
+#EXTINF:-1 tvg-id="megapix" tvg-name="Megapix" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/megapix-150x150.png" group-title="Canais de TV",Megapix
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/megapix.m3u8
+#EXTINF:-1 tvg-id="max-3" tvg-name="Max – 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/max-2-150x150.png" group-title="Canais de TV",Max – 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/max3.m3u8
+#EXTINF:-1 tvg-id="max-2" tvg-name="Max – 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/max-1-150x150.png" group-title="Canais de TV",Max – 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/max2.m3u8
+#EXTINF:-1 tvg-id="max-1" tvg-name="Max – 1" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/max-150x150.png" group-title="Canais de TV",Max – 1
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/max1.m3u8
+#EXTINF:-1 tvg-id="master-chef" tvg-name="Master chef" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cheftv-150x150.png" group-title="Canais de TV",Master chef
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/masterchef.m3u8
+#EXTINF:-1 tvg-id="history-2" tvg-name="History 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/history2-150x150.png" group-title="Canais de TV",History 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/history2.m3u8
+#EXTINF:-1 tvg-id="history" tvg-name="History" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/history-150x150.jpg" group-title="Canais de TV",History
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/history.m3u8
+#EXTINF:-1 tvg-id="hgtv" tvg-name="HGTV" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hgtv-150x150.png" group-title="Canais de TV",HGTV
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hgtv.m3u8
+#EXTINF:-1 tvg-id="hbo-xtreme" tvg-name="HBO Xtreme" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hboxtreme-150x150.png" group-title="Canais de TV",HBO Xtreme
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hboxtreme.m3u8
+#EXTINF:-1 tvg-id="hbo-pop" tvg-name="HBO POP" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hbopop-150x150.png" group-title="Canais de TV",HBO POP
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hbopop.m3u8
+#EXTINF:-1 tvg-id="hbo-plus" tvg-name="HBO Plus" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hboplus-150x150.png" group-title="Canais de TV",HBO Plus
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hboplus.m3u8
+#EXTINF:-1 tvg-id="hbo-mundi" tvg-name="HBO Mundi" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hbomundi-150x150.png" group-title="Canais de TV",HBO Mundi
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hbomundi.m3u8
+#EXTINF:-1 tvg-id="hbo-family" tvg-name="HBO Family" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hbofamily-150x150.png" group-title="Canais de TV",HBO Family
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hbofamily.m3u8
+#EXTINF:-1 tvg-id="hbo-2" tvg-name="HBO 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hbo2-150x150.png" group-title="Canais de TV",HBO 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hbo2.m3u8
+#EXTINF:-1 tvg-id="hbo" tvg-name="HBO" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/hbo-150x150.png" group-title="Canais de TV",HBO
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/hbo.m3u8
+#EXTINF:-1 tvg-id="gnt" tvg-name="GNT" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/gnt-150x150.png" group-title="Canais de TV",GNT
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/gnt.m3u8
+#EXTINF:-1 tvg-id="gloob" tvg-name="Gloob" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/gloob-150x150.png" group-title="Canais de TV",Gloob
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/gloob.m3u8
+#EXTINF:-1 tvg-id="globo-rs" tvg-name="Globo RS" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/globosp-3-150x150.png" group-title="Canais de TV",Globo RS
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/globors.m3u8
+#EXTINF:-1 tvg-id="globo-am" tvg-name="Globo AM" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/globosp-2-150x150.png" group-title="Canais de TV",Globo AM
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/globoam.m3u8
+#EXTINF:-1 tvg-id="globo-mg" tvg-name="Globo MG" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/globosp-1-150x150.png" group-title="Canais de TV",Globo MG
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/globomg.m3u8
+#EXTINF:-1 tvg-id="globo-sp" tvg-name="Globo SP" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/globosp-150x150.png" group-title="Canais de TV",Globo SP
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/globosp.m3u8
+#EXTINF:-1 tvg-id="globo-rj" tvg-name="Globo RJ" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/globorj-150x150.png" group-title="Canais de TV",Globo RJ
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/globorj.m3u8
+#EXTINF:-1 tvg-id="globo-news" tvg-name="Globo News" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/globonews-150x150.png" group-title="Canais de TV",Globo News
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/globonews.m3u8
+#EXTINF:-1 tvg-id="food-network" tvg-name="Food Network" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/foodnetwork-150x150.png" group-title="Canais de TV",Food Network
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/foodnetwork.m3u8
+#EXTINF:-1 tvg-id="fish-tv" tvg-name="Fish TV" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/fishtv-150x150.png" group-title="Canais de TV",Fish TV
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/fish.m3u8
+#EXTINF:-1 tvg-id="espn-6" tvg-name="Espn 6" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/espn6-150x150.png" group-title="Canais de TV",Espn 6
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/espn6.m3u8
+#EXTINF:-1 tvg-id="espn-4" tvg-name="Espn 4" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/espn4-150x150.png" group-title="Canais de TV",Espn 4
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/espn4.m3u8
+#EXTINF:-1 tvg-id="espn-5" tvg-name="Espn 5" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/espn5-150x150.png" group-title="Canais de TV",Espn 5
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/espn5.m3u8
+#EXTINF:-1 tvg-id="espn-3" tvg-name="Espn 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/espn3-150x150.png" group-title="Canais de TV",Espn 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/espn3.m3u8
+#EXTINF:-1 tvg-id="espn-2" tvg-name="Espn 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/espn2-150x150.png" group-title="Canais de TV",Espn 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/espn2.m3u8
+#EXTINF:-1 tvg-id="espn" tvg-name="Espn" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/espn-150x150.png" group-title="Canais de TV",Espn
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/espn.m3u8
+#EXTINF:-1 tvg-id="disney-plus-3" tvg-name="Disney Plus 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/disneyplus-2-150x150.png" group-title="Canais de TV",Disney Plus 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/disneyplus3.m3u8
+#EXTINF:-1 tvg-id="disney-plus-2" tvg-name="Disney Plus 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/disneyplus-1-150x150.png" group-title="Canais de TV",Disney Plus 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/disneyplus2.m3u8
+#EXTINF:-1 tvg-id="disney-plus-1" tvg-name="Disney Plus 1" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/disneyplus-150x150.png" group-title="Canais de TV",Disney Plus 1
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/disneyplus1.m3u8
+#EXTINF:-1 tvg-id="discovery-world" tvg-name="Discovery World" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryworld-150x150.png" group-title="Canais de TV",Discovery World
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryword.m3u8
+#EXTINF:-1 tvg-id="discovery-theater" tvg-name="Discovery Theater" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverytheater-150x150.png" group-title="Canais de TV",Discovery Theater
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverytheather.m3u8
+#EXTINF:-1 tvg-id="discovery-turbo" tvg-name="Discovery Turbo" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryturbo-150x150.png" group-title="Canais de TV",Discovery Turbo
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryturbo.m3u8
+#EXTINF:-1 tvg-id="discovery-science" tvg-name="Discovery Science" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryscience-150x150.png" group-title="Canais de TV",Discovery Science
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryscience.m3u8
+#EXTINF:-1 tvg-id="discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverykids-150x150.png" group-title="Canais de TV",Discovery Kids
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverykids.m3u8
+#EXTINF:-1 tvg-id="discovery-id" tvg-name="Discovery ID" tvg-logo="https://streamverde.net/wp-content/uploads/2026/03/01/novo-logo-investigacao-discovery-150x150.jpg" group-title="Canais de TV",Discovery ID
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryid.m3u8
+#EXTINF:-1 tvg-id="discovery-hh" tvg-name="Discovery H&H" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryhh-150x150.png" group-title="Canais de TV",Discovery H&H
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryhh.m3u8
+#EXTINF:-1 tvg-id="discovery-channel" tvg-name="Discovery Channel" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverychannel-150x150.png" group-title="Canais de TV",Discovery Channel
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverychannel.m3u8
+#EXTINF:-1 tvg-id="cultura" tvg-name="Cultura" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cultura-150x150.png" group-title="Canais de TV",Cultura
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/cultura.m3u8
+#EXTINF:-1 tvg-id="comedy-central" tvg-name="Comedy Central" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/comedycentral-150x150.png" group-title="Canais de TV",Comedy Central
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/comedycentral.m3u8
+#EXTINF:-1 tvg-id="combate" tvg-name="Combate" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/combate-150x150.png" group-title="Canais de TV",Combate
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/combate.m3u8
+#EXTINF:-1 tvg-id="cnn-brasil" tvg-name="CNN Brasil" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/20/cnn-150x150.jpg" group-title="Canais de TV",CNN Brasil
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/cnnbrasil.m3u8
+#EXTINF:-1 tvg-id="cinemax" tvg-name="Cinemax" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/20/cinemax-150x150.jpg" group-title="Canais de TV",Cinemax
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/cinemax.m3u8
+#EXTINF:-1 tvg-id="cazetv-3" tvg-name="CazeTV 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cazetv-2-150x150.png" group-title="Canais de TV",CazeTV 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/caze3.m3u8
+#EXTINF:-1 tvg-id="cazetv-2" tvg-name="CazeTV 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cazetv-1-150x150.png" group-title="Canais de TV",CazeTV 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/caze2.m3u8
+#EXTINF:-1 tvg-id="cazetv-1" tvg-name="CazeTV 1" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cazetv-150x150.png" group-title="Canais de TV",CazeTV 1
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/caze1.m3u8
+#EXTINF:-1 tvg-id="cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cartoonnetwork-150x150.png" group-title="Canais de TV",Cartoon Network
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/cartoonnetwork.m3u8
+#EXTINF:-1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cartoonito-150x150.png" group-title="Canais de TV",Cartoonito
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/cartoonito.m3u8
+#EXTINF:-1 tvg-id="cancao-nova" tvg-name="Canção Nova" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cancaonova-150x150.png" group-title="Canais de TV",Canção Nova
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/cancaonova.m3u8
+#EXTINF:-1 tvg-id="band-sports" tvg-name="Band Sports" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bandsports-150x150.png" group-title="Canais de TV",Band Sports
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bandsports.m3u8
+#EXTINF:-1 tvg-id="band-news" tvg-name="Band News" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bandnews-150x150.png" group-title="Canais de TV",Band News
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bandnews.m3u8
+#EXTINF:-1 tvg-id="band" tvg-name="Band" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/band-150x150.png" group-title="Canais de TV",Band
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/band.m3u8
+#EXTINF:-1 tvg-id="axn" tvg-name="AXN" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/axn-150x150.png" group-title="Canais de TV",AXN
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/axn.m3u8
+#EXTINF:-1 tvg-id="aparecida" tvg-name="Aparecida" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tvaparecida-150x150.png" group-title="Canais de TV",Aparecida
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/aparecida.m3u8
+#EXTINF:-1 tvg-id="animal-planet" tvg-name="Animal Planet" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/20/animal-150x150.jpg" group-title="Canais de TV",Animal Planet
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/animalplanet.m3u8
+#EXTINF:-1 tvg-id="ae" tvg-name="A&E" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/24/ae-150x150.jpg" group-title="Canais de TV",A&E
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/ae.m3u8
+#EXTINF:-1 tvg-id="24h-os-simpsons" tvg-name="24H Os Simpsons" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/24h-2-150x150.png" group-title="Canais de TV",24H Os Simpsons
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/24h_simpsons.m3u8
+#EXTINF:-1 tvg-id="adult-swim" tvg-name="Adult Swim" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/24/adultswim-150x150.jpg" group-title="Canais de TV",Adult Swim
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/adultswim.m3u8
+#EXTINF:-1 tvg-id="24h-todo-mundo-odeia-o-cris" tvg-name="24H Todo Mundo Odeia o Cris" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/24h-1-150x150.png" group-title="Canais de TV",24H Todo Mundo Odeia o Cris
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/24h_odeiachris.m3u8
+#EXTINF:-1 tvg-id="24h-dragon-ball-z" tvg-name="24H Dragon Ball Z" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/24h-150x150.png" group-title="Canais de TV",24H Dragon Ball Z
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/24h_dragonball.m3u8
+#EXTINF:-1 tvg-id="bbb-10" tvg-name="BBB – 10" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-10-150x150.png" group-title="Canais de TV",BBB – 10
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb10.m3u8
+#EXTINF:-1 tvg-id="bbb-9" tvg-name="BBB – 9" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-9-150x150.png" group-title="Canais de TV",BBB – 9
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb9.m3u8
+#EXTINF:-1 tvg-id="bbb-8" tvg-name="BBB – 8" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-8-150x150.png" group-title="Canais de TV",BBB – 8
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb8.m3u8
+#EXTINF:-1 tvg-id="bbb-6" tvg-name="BBB – 6" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-6-150x150.png" group-title="Canais de TV",BBB – 6
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb6.m3u8
+#EXTINF:-1 tvg-id="bbb-7" tvg-name="BBB – 7" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-7-150x150.png" group-title="Canais de TV",BBB – 7
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb7.m3u8
+#EXTINF:-1 tvg-id="bbb-5" tvg-name="BBB – 5" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-5-150x150.png" group-title="Canais de TV",BBB – 5
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb5.m3u8
+#EXTINF:-1 tvg-id="bbb-4" tvg-name="BBB – 4" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-4-150x150.png" group-title="Canais de TV",BBB – 4
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb4.m3u8
+#EXTINF:-1 tvg-id="bbb-3" tvg-name="BBB – 3" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-3-150x150.png" group-title="Canais de TV",BBB – 3
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb3.m3u8
+#EXTINF:-1 tvg-id="bbb-2" tvg-name="BBB – 2" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-2-150x150.png" group-title="Canais de TV",BBB – 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb2.m3u8
+#EXTINF:-1 tvg-id="bbb-1" tvg-name="BBB – 1" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-1-150x150.png" group-title="Canais de TV",BBB – 1
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbb1.m3u8
+#EXTINF:-1 tvg-id="bbb-mosaico" tvg-name="BBB – Mosaico" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/bbb-150x150.png" group-title="Canais de TV",BBB – Mosaico
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/bbbmosaico.m3u8
