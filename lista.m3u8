@@ -77,70 +77,6 @@ http://serverdg.me:80/live/64072183/3487509/3916000.m3u8|User-Agent=XC-IPTV
 http://serverdg.me:80/live/64072183/3487509/3916836.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="http://receitasdebolodepote.top:80/images/w-wAFTbCPSIWBXmdKPg1XK2iGVfTReB9TWAUuwytJXy7KwRsLBebPgQwzBX-NsPJ1eoZtjC2aEALn-nYc_RIwg.png" group-title="Canais Abertos",TV NOVO TEMPO HD
 http://serverdg.me:80/live/64072183/3487509/3932659.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/20/animal.jpg" group-title="Documentários",Animal Planet
-https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/animalplanet.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET FHD
-http://serverdg.me:80/live/64072183/3487509/3916550.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET FHD
-http://serverdg.me:80/live/64072183/3487509/3932559.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET FHD H265
-http://serverdg.me:80/live/64072183/3487509/4002914.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET HD
-http://serverdg.me:80/live/64072183/3487509/3916551.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET HD
-http://serverdg.me:80/live/64072183/3487509/3932560.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET SD
-http://serverdg.me:80/live/64072183/3487509/3916552.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET SD
-http://serverdg.me:80/live/64072183/3487509/3932561.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 FHD
-http://serverdg.me:80/live/64072183/3487509/3916556.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 FHD
-http://serverdg.me:80/live/64072183/3487509/3932565.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 FHD H265
-http://serverdg.me:80/live/64072183/3487509/4002957.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 HD
-http://serverdg.me:80/live/64072183/3487509/3916557.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 HD
-http://serverdg.me:80/live/64072183/3487509/3932566.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 SD
-http://serverdg.me:80/live/64072183/3487509/3916558.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 SD
-http://serverdg.me:80/live/64072183/3487509/3932567.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/history.jpg" group-title="Documentários",History
-https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/history.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/history2.png" group-title="Documentários",History 2
-https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/history2.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY FHD
-http://serverdg.me:80/live/64072183/3487509/3916559.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY FHD
-http://serverdg.me:80/live/64072183/3487509/3932568.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY FHD H265
-http://serverdg.me:80/live/64072183/3487509/4002956.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY HD
-http://serverdg.me:80/live/64072183/3487509/3916560.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY HD
-http://serverdg.me:80/live/64072183/3487509/3932569.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY SD
-http://serverdg.me:80/live/64072183/3487509/3916561.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY SD
-http://serverdg.me:80/live/64072183/3487509/3932570.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tlc.png" group-title="Documentários",TLC
-https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/tlc.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC FHD
-http://serverdg.me:80/live/64072183/3487509/3916604.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC FHD
-http://serverdg.me:80/live/64072183/3487509/3932631.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC FHD H265
-http://serverdg.me:80/live/64072183/3487509/4002987.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC HD
-http://serverdg.me:80/live/64072183/3487509/3916605.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC HD
-http://serverdg.me:80/live/64072183/3487509/3932632.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC SD
-http://serverdg.me:80/live/64072183/3487509/3916606.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC SD
-http://serverdg.me:80/live/64072183/3487509/3932633.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverychannel.png" group-title="Discovery",Discovery Channel
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverychannel.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Discovery",DISCOVERY CHANNEL FHD
@@ -175,12 +111,6 @@ http://serverdg.me:80/live/64072183/3487509/4309227.m3u8|User-Agent=XC-IPTV
 http://serverdg.me:80/live/64072183/3487509/4309228.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/03/01/novo-logo-investigacao-discovery.jpg" group-title="Discovery",Discovery ID
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryid.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverykids.png" group-title="Discovery",Discovery Kids
-https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverykids.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_kids.png" group-title="Discovery",DISCOVERY KIDS FHD
-http://serverdg.me:80/live/64072183/3487509/4309229.m3u8|User-Agent=XC-IPTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_kids.png" group-title="Discovery",DISCOVERY KIDS FHD H265
-http://serverdg.me:80/live/64072183/3487509/4002928.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryscience.png" group-title="Discovery",Discovery Science
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryscience.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Discovery",DISCOVERY SCIENCE FHD
@@ -245,6 +175,168 @@ http://serverdg.me:80/live/64072183/3487509/4309251.m3u8|User-Agent=XC-IPTV
 http://serverdg.me:80/live/64072183/3487509/4309252.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLwo22A-pPDJiH4PPJ5ugo5qZ19vGjkDwjgA&amp;s" group-title="Discovery",INVESTIGATION DISCOVERY FHD H265
 http://serverdg.me:80/live/64072183/3487509/4002958.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/20/animal.jpg" group-title="Documentários",Animal Planet
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/animalplanet.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET FHD
+http://serverdg.me:80/live/64072183/3487509/3916550.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET FHD
+http://serverdg.me:80/live/64072183/3487509/3932559.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002914.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET HD
+http://serverdg.me:80/live/64072183/3487509/3916551.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET HD
+http://serverdg.me:80/live/64072183/3487509/3932560.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET SD
+http://serverdg.me:80/live/64072183/3487509/3916552.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/animal_planet.png" group-title="Documentários",ANIMAL PLANET SD
+http://serverdg.me:80/live/64072183/3487509/3932561.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverychannel.png" group-title="Documentários",Discovery Channel
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverychannel.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Documentários",DISCOVERY CHANNEL FHD
+http://serverdg.me:80/live/64072183/3487509/4309217.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Documentários",DISCOVERY CHANNEL FHD
+http://serverdg.me:80/live/64072183/3487509/4309218.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Documentários",DISCOVERY CHANNEL FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002926.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Documentários",DISCOVERY CHANNEL HD
+http://serverdg.me:80/live/64072183/3487509/4309219.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Documentários",DISCOVERY CHANNEL HD
+http://serverdg.me:80/live/64072183/3487509/4309220.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Documentários",DISCOVERY CHANNEL SD
+http://serverdg.me:80/live/64072183/3487509/4309221.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_channel.png" group-title="Documentários",DISCOVERY CHANNEL SD
+http://serverdg.me:80/live/64072183/3487509/4309222.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryhh.png" group-title="Documentários",Discovery H&H
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryhh.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_home_health.png" group-title="Documentários",DISCOVERY HOME & HEALTH FHD
+http://serverdg.me:80/live/64072183/3487509/4309223.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_home_health.png" group-title="Documentários",DISCOVERY HOME & HEALTH FHD
+http://serverdg.me:80/live/64072183/3487509/4309224.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_home_health.png" group-title="Documentários",DISCOVERY HOME & HEALTH FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002927.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_home_health.png" group-title="Documentários",DISCOVERY HOME & HEALTH HD
+http://serverdg.me:80/live/64072183/3487509/4309225.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_home_health.png" group-title="Documentários",DISCOVERY HOME & HEALTH HD
+http://serverdg.me:80/live/64072183/3487509/4309226.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_home_health.png" group-title="Documentários",DISCOVERY HOME & HEALTH SD
+http://serverdg.me:80/live/64072183/3487509/4309227.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_home_health.png" group-title="Documentários",DISCOVERY HOME & HEALTH SD
+http://serverdg.me:80/live/64072183/3487509/4309228.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/03/01/novo-logo-investigacao-discovery.jpg" group-title="Documentários",Discovery ID
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryid.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryscience.png" group-title="Documentários",Discovery Science
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryscience.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Documentários",DISCOVERY SCIENCE FHD
+http://serverdg.me:80/live/64072183/3487509/4309230.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Documentários",DISCOVERY SCIENCE FHD
+http://serverdg.me:80/live/64072183/3487509/4309231.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Documentários",DISCOVERY SCIENCE FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002929.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Documentários",DISCOVERY SCIENCE HD
+http://serverdg.me:80/live/64072183/3487509/4309232.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Documentários",DISCOVERY SCIENCE HD
+http://serverdg.me:80/live/64072183/3487509/4309233.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Documentários",DISCOVERY SCIENCE SD
+http://serverdg.me:80/live/64072183/3487509/4309234.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_science.png" group-title="Documentários",DISCOVERY SCIENCE SD
+http://serverdg.me:80/live/64072183/3487509/4309235.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverytheater.png" group-title="Documentários",Discovery Theater
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverytheather.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_theater.png" group-title="Documentários",DISCOVERY THEATER FHD
+http://serverdg.me:80/live/64072183/3487509/4309236.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_theater.png" group-title="Documentários",DISCOVERY THEATER FHD
+http://serverdg.me:80/live/64072183/3487509/4309237.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_theater.png" group-title="Documentários",DISCOVERY THEATER FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002930.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_theater.png" group-title="Documentários",DISCOVERY THEATER HD
+http://serverdg.me:80/live/64072183/3487509/4309238.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_theater.png" group-title="Documentários",DISCOVERY THEATER HD
+http://serverdg.me:80/live/64072183/3487509/4309239.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_theater.png" group-title="Documentários",DISCOVERY THEATER SD
+http://serverdg.me:80/live/64072183/3487509/4309240.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_theater.png" group-title="Documentários",DISCOVERY THEATER SD
+http://serverdg.me:80/live/64072183/3487509/4309241.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryturbo.png" group-title="Documentários",Discovery Turbo
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryturbo.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_turbo.png" group-title="Documentários",DISCOVERY TURBO FHD
+http://serverdg.me:80/live/64072183/3487509/4309242.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_turbo.png" group-title="Documentários",DISCOVERY TURBO FHD
+http://serverdg.me:80/live/64072183/3487509/4309243.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_turbo.png" group-title="Documentários",DISCOVERY TURBO FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002931.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_turbo.png" group-title="Documentários",DISCOVERY TURBO HD
+http://serverdg.me:80/live/64072183/3487509/4309244.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_turbo.png" group-title="Documentários",DISCOVERY TURBO HD
+http://serverdg.me:80/live/64072183/3487509/4309245.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_turbo.png" group-title="Documentários",DISCOVERY TURBO SD
+http://serverdg.me:80/live/64072183/3487509/4309246.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_turbo.png" group-title="Documentários",DISCOVERY TURBO SD
+http://serverdg.me:80/live/64072183/3487509/4309247.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoveryworld.png" group-title="Documentários",Discovery World
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoveryword.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_world.png" group-title="Documentários",DISCOVERY WORLD FHD
+http://serverdg.me:80/live/64072183/3487509/4309248.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_world.png" group-title="Documentários",DISCOVERY WORLD FHD
+http://serverdg.me:80/live/64072183/3487509/4309249.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_world.png" group-title="Documentários",DISCOVERY WORLD FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002932.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_world.png" group-title="Documentários",DISCOVERY WORLD HD
+http://serverdg.me:80/live/64072183/3487509/4309250.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_world.png" group-title="Documentários",DISCOVERY WORLD SD
+http://serverdg.me:80/live/64072183/3487509/4309251.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_world.png" group-title="Documentários",DISCOVERY WORLD SD
+http://serverdg.me:80/live/64072183/3487509/4309252.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 FHD
+http://serverdg.me:80/live/64072183/3487509/3916556.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 FHD
+http://serverdg.me:80/live/64072183/3487509/3932565.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002957.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 HD
+http://serverdg.me:80/live/64072183/3487509/3916557.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 HD
+http://serverdg.me:80/live/64072183/3487509/3932566.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 SD
+http://serverdg.me:80/live/64072183/3487509/3916558.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/h2.png" group-title="Documentários",H2 SD
+http://serverdg.me:80/live/64072183/3487509/3932567.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/history.jpg" group-title="Documentários",History
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/history.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/history2.png" group-title="Documentários",History 2
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/history2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY FHD
+http://serverdg.me:80/live/64072183/3487509/3916559.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY FHD
+http://serverdg.me:80/live/64072183/3487509/3932568.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002956.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY HD
+http://serverdg.me:80/live/64072183/3487509/3916560.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY HD
+http://serverdg.me:80/live/64072183/3487509/3932569.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY SD
+http://serverdg.me:80/live/64072183/3487509/3916561.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/history.png" group-title="Documentários",HISTORY SD
+http://serverdg.me:80/live/64072183/3487509/3932570.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLwo22A-pPDJiH4PPJ5ugo5qZ19vGjkDwjgA&amp;s" group-title="Documentários",INVESTIGATION DISCOVERY FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002958.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/tlc.png" group-title="Documentários",TLC
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/tlc.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC FHD
+http://serverdg.me:80/live/64072183/3487509/3916604.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC FHD
+http://serverdg.me:80/live/64072183/3487509/3932631.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002987.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC HD
+http://serverdg.me:80/live/64072183/3487509/3916605.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC HD
+http://serverdg.me:80/live/64072183/3487509/3932632.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC SD
+http://serverdg.me:80/live/64072183/3487509/3916606.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/tlc.png" group-title="Documentários",TLC SD
+http://serverdg.me:80/live/64072183/3487509/3932633.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cazetv.png" group-title="Esportes",CazeTV 1
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/caze1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cazetv-1.png" group-title="Esportes",CazeTV 2
@@ -1465,6 +1557,12 @@ https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde
 http://serverdg.me:80/live/64072183/3487509/4002921.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/cartoonito.png" group-title="Infantil",Cartoonito
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/cartoonito.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/discoverykids.png" group-title="Infantil",Discovery Kids
+https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/discoverykids.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_kids.png" group-title="Infantil",DISCOVERY KIDS FHD
+http://serverdg.me:80/live/64072183/3487509/4309229.m3u8|User-Agent=XC-IPTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/discovery_kids.png" group-title="Infantil",DISCOVERY KIDS FHD H265
+http://serverdg.me:80/live/64072183/3487509/4002928.m3u8|User-Agent=XC-IPTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://streamverde.net/wp-content/uploads/2026/02/19/gloob.png" group-title="Infantil",Gloob
 https://879dbfe3a7d15d845fc3426c009281a8.sv-nl-07-cloudfront-net.lat/streamverde/gloob.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://skyrisk.github.io/brazucaplay/logos/gloob.png" group-title="Infantil",GLOOB FHD H265
